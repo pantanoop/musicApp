@@ -1,0 +1,49 @@
+type User @table {
+  displayName: String!
+  createdAt: Timestamp!
+  email: String
+  photoUrl: String
+}
+
+type Song @table {
+  title: String!
+  artist: String!
+  createdAt: Timestamp!
+  album: String
+  genre: String
+  releaseYear: Int
+}
+
+type Listen @table {
+  user: User
+  song: Song
+  createdAt: Timestamp!
+  listenDate: Date!
+  platform: String
+}
+
+type Review @table {
+  song: Song
+  user: User
+  listen: Listen
+  rating: Int!
+  createdAt: Timestamp!
+  updatedAt: Timestamp!
+  reviewText: String
+}
+
+type Playlist @table {
+  user: User
+  name: String!
+  public: Boolean!
+  createdAt: Timestamp!
+  updatedAt: Timestamp!
+  description: String
+}
+
+type PlaylistSong @table(key: ["playlist", "song"]) {
+  playlist: Playlist!
+  song: Song!
+  position: Int!
+  note: String
+}

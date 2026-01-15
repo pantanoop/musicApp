@@ -1,0 +1,129 @@
+.tracks-panel {
+  width: 480px;
+  min-width: 280px;
+  background-color:black;
+  border-right: 1px solid #ece0e0;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  color:white
+}
+
+.tracks-panel .MuiInputBase-root {
+  background-color: #191414; 
+  color:white;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  padding-left: 8px;
+}
+
+.track-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 8px;
+  /* background-color: #e7dcdc; */
+  background-color: #191414; 
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  color:white;
+  /* font-size: medium; */
+  font-weight:250;
+}
+
+.track-card:hover {
+  background-color: #414142;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  /* transform: scale(0,2) */
+}
+
+.track-card.selected {
+  background-color: #000000;
+  color: white;
+}
+
+.track-card .MuiAvatar-root {
+  width: 50px;
+  height: 50px;
+  border-radius: 30%;
+}
+
+.track-info {
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+ 
+  
+}
+
+.track-info .trackname {
+  font-weight: 450;
+  font-size: medium;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.track-info .last-message {
+  font-size: 12px;
+  color: #555;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.tracks-panel .top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.tracks-panel .top-header .chats-label {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+}
+
+.tracks-panel .top-header .icon-group {
+  display: flex;
+  gap: 10px;
+}
+
+.tracks-panel .top-header .icon-group svg {
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s ease;
+}
+
+.tracks-panel .top-header .icon-group svg:hover {
+  color: #1976d2;
+}
+
+.track-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+  background-color: #888;
+}
+
+.loading {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin: 10px 0;
+}
+
+.logo-container {
+    background-color: #191414; 
+    display: inline-block;
+}
+
+.spotify-logo {
+    width: 70px; 
+    height: 70px;
+    border-radius: 50%;
+}
